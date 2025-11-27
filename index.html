@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Working with dictionaries</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+
+    <style>
+        body{
+            text-align: center;
+        }
+    </style>
+
+</head>
+<body>
+    <div id="output">
+        <h1>School clubs</h1>
+        <label>school clubs:</label>
+            
+
+            <select id="select" value="Test1" name="Test1" onchange="selectChanged()">
+                <option value="1">One</option>
+                <option value="2">Two</option>
+                <option value="3">Three</option>
+                <option value="4">Four</option>
+                <option value="5">Five</option>
+                </select>
+
+                <div class="container">
+                <div id="box1" class="box hidden">1</div>
+                <div id="box2" class="box hidden">2</div>
+                <div id="box3" class="box hidden">3</div>
+                <div id="box4" class="box hidden">4</div>
+                <div id="box5" class="box hidden">5</div>
+                </div>
+
+    </div>
+    <py-script src="main.py"></py-script>
+</body>
+</html>
